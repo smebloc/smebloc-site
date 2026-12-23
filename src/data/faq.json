@@ -1,0 +1,36 @@
+{
+  "items": [
+    {
+      "q": "What type of software does SMEbloc develop?",
+      "a": "Custom business software: manufacturing and production systems, quality and rejection tracking, inventory and stock management, workflow automation, management dashboards, and web and mobile applications. Each system is developed according to the client's requirements."
+    },
+    {
+      "q": "Does SMEbloc develop customized manufacturing software?",
+      "a": "Yes. Manufacturing is our main focus: job cards, production tracking, rejection tracking, stock registers, dispatch notes and management reports, built around how your shop floor actually works."
+    },
+    {
+      "q": "Can you convert our existing registers and Excel sheets into software?",
+      "a": "Yes, that is the usual starting point. We study your registers and sheets, understand what each entry is for, and design a digital workflow that does the same job with less manual re-entry. Whether existing data can be carried over depends on how it is stored, which we check in the first conversation."
+    },
+    {
+      "q": "Can the software be customized according to our workflow?",
+      "a": "Yes. We design around the workflow you approve, rather than asking your team to adapt to a fixed template."
+    },
+    {
+      "q": "Can we start with a small solution and expand later?",
+      "a": "Yes. You can start with one process, such as job cards or rejection tracking, and add more modules as your requirements grow."
+    },
+    {
+      "q": "Do you develop web and mobile applications?",
+      "a": "Yes. We develop web applications for the office and apps for phones and tablets for shop-floor entries, depending on what the process needs."
+    },
+    {
+      "q": "How does the project development process work?",
+      "a": "In six steps: we understand your workflow, analyze the requirements, design the solution, develop it, implement it with your team, and support it according to the agreed scope. The steps are shown in the How we work section above."
+    },
+    {
+      "q": "How can we discuss our software requirements?",
+      "a": "Send us the enquiry form below with a short description of the process you want to improve.{{FAQ_CONTACT_EXTRA}} A photo of one slip, register or spreadsheet is enough to start."
+    }
+  ]
+}

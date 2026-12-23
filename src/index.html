@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>SMEbloc | Custom Software for Manufacturing &amp; SMEs</title>
+<meta name="description" content="SMEbloc builds customized manufacturing software, business management systems, workflow automation solutions, and web applications for small and medium enterprises.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0F1327">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/logo-square.png">
+{{SEO_TAGS}}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=Caveat:wght@600&amp;display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+{{JSONLD}}
+{{ANALYTICS}}
+<script>document.documentElement.className='js'</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hdr" id="hdr">
+  <div class="hdr-in">
+    <a class="mark" href="#top" aria-label="SMEbloc, back to top"><img src="assets/logo.png" width="118" height="34" alt="SMEbloc logo"></a>
+    <button class="menu-btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#demos">Demos</a>
+      <a href="#industries">Industries</a>
+      <a href="#process">How we work</a>
+      <a href="#why">Why SMEbloc</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta" href="#contact" data-track="cta_nav_contact"><span>Contact</span></a>
+    </nav>
+  </div>
+</header>
+<a class="fab" id="fab" href="#contact" data-track="cta_fab_contact">Talk to us</a>
+
+<main id="main">
+
+  <section class="scene" id="top" aria-labelledby="h1">
+    <div class="stage" id="stage">
+      <div class="field" id="field" aria-hidden="true"></div>
+      <div class="hero-copy" id="says">
+        <h1 id="h1">Custom Software for Manufacturing Businesses.</h1>
+        <p class="sub">From shop-floor operations to management dashboards, we turn your manual business processes into organized digital systems.</p>
+        <div class="cta-row">
+          <a class="btn" href="#contact" data-track="cta_hero_contact">Talk to us</a>
+          <a class="link" href="#demos" data-track="cta_hero_demos">Try the manufacturing demos</a>
+        </div>
+        <div class="story">
+          <p class="say">Your business runs on paper slips and one person's memory.</p>
+          <p class="say" aria-hidden="true">So we sort it. Every slip gets a place.</p>
+          <p class="say" aria-hidden="true">Simple Operations. Enterprise Scale.</p>
+        </div>
+        <div class="hint" aria-hidden="true"><i></i><span>Scroll to sort the desk</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec ink" id="services" aria-labelledby="h-services" data-nav>
+    <div class="wrap">
+      <div class="sec-h">
+        <h2 id="h-services">Custom software, built around your process</h2>
+        <p class="lede">SMEbloc is a custom software development company for manufacturing businesses and other SMEs. Every system is developed to your requirements, not squeezed into a fixed template.</p>
+      </div>
+      <div class="svc" id="svc">
+        <div class="svc-list">
+{{SERVICE_GROUPS}}
+        </div>
+        <div class="svc-vis" id="svc-vis" role="group" aria-label="Animated concept previews of the services">
+          <div class="pv on" data-pv="floor" data-name="services_floor"></div>
+          <div class="pv" data-pv="business" data-name="services_business"></div>
+          <div class="pv" data-pv="team" data-name="services_team"></div>
+          <div class="pv" data-pv="plan" data-name="services_plan"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec surf" id="demos" aria-labelledby="h-demos" data-nav>
+    <div class="wrap">
+      <div class="sec-h">
+        <p class="tag">Interactive demo with sample data</p>
+        <h2 id="h-demos">Manufacturing, from job card to dispatch</h2>
+        <p class="lede">Try it. Start a job, log a rejection, issue stock, create a dispatch note. The demos run in your browser on sample data to show how this kind of software can work. They are concept previews, not client projects.</p>
+      </div>
+      <div class="app" id="app">
+        <div class="app-nav" role="tablist" aria-label="Manufacturing demos" aria-orientation="vertical">
+          <button class="tab" role="tab" id="t-jobs" type="button" aria-controls="p-jobs" style="--tc:var(--y)">Job cards</button>
+          <button class="tab" role="tab" id="t-rejections" type="button" aria-controls="p-rejections" style="--tc:var(--p)">Rejection tracking</button>
+          <button class="tab" role="tab" id="t-stock" type="button" aria-controls="p-stock" style="--tc:var(--b)">Stock register</button>
+          <button class="tab" role="tab" id="t-dispatch" type="button" aria-controls="p-dispatch" style="--tc:var(--w)">Dispatch note</button>
+          <button class="tab" role="tab" id="t-analysis" type="button" aria-controls="p-analysis" style="--tc:var(--g)">Rejection analysis</button>
+        </div>
+        <div class="app-body">
+          <div class="app-panel on" role="tabpanel" id="p-jobs" aria-labelledby="t-jobs" data-demo="jobs">
+            <h3>Job card management</h3>
+            <p class="app-intro">Every job's planned quantity, output and status in one place, so nobody has to walk the floor to ask.</p>
+            <ul class="replaces"><li><span class="paper">Job card</span></li><li class="mod2">becomes a live job card</li></ul>
+            <div class="demo-stage"></div>
+          </div>
+          <div class="app-panel" role="tabpanel" id="p-rejections" aria-labelledby="t-rejections" data-demo="rejections">
+            <h3>Rejection tracking</h3>
+            <p class="app-intro">Log a defect and quantity against a job card where it happens. The analysis updates at once.</p>
+            <ul class="replaces"><li><span class="paper">Rejection tally</span></li><li class="mod2">becomes a rejection log</li></ul>
+            <div class="demo-stage"></div>
+          </div>
+          <div class="app-panel" role="tabpanel" id="p-stock" aria-labelledby="t-stock" data-demo="stock">
+            <h3>Stock register</h3>
+            <p class="app-intro">Issue and receive material, and see at a glance what is running low.</p>
+            <ul class="replaces"><li><span class="paper">Stock register</span></li><li class="mod2">becomes a live stock register</li></ul>
+            <div class="demo-stage"></div>
+          </div>
+          <div class="app-panel" role="tabpanel" id="p-dispatch" aria-labelledby="t-dispatch" data-demo="dispatch">
+            <h3>Dispatch note</h3>
+            <p class="app-intro">Create the note from a completed job card, with the next number filled in for you.</p>
+            <ul class="replaces"><li><span class="paper">Dispatch note</span></li><li class="mod2">becomes a generated dispatch note</li></ul>
+            <div class="demo-stage"></div>
+          </div>
+          <div class="app-panel" role="tabpanel" id="p-analysis" aria-labelledby="t-analysis" data-demo="analysis">
+            <h3>Rejection analysis</h3>
+            <p class="app-intro">A Pareto chart built from the rejections your team has logged. It shows which few causes account for most of the loss.</p>
+            <ul class="replaces"><li><span class="paper">Weekly tally</span></li><li class="mod2">becomes a Pareto chart</li></ul>
+            <div class="demo-stage"></div>
+          </div>
+        </div>
+      </div>
+      <noscript><p class="note">The interactive demos need JavaScript. The descriptions above explain what each one shows.</p></noscript>
+    </div>
+  </section>
+
+  <section class="sec ink" id="industries" aria-labelledby="h-ind" data-nav>
+    <div class="wrap">
+      <div class="sec-h">
+        <p class="tag">Concept preview with sample data</p>
+        <h2 id="h-ind">Other industries, same approach</h2>
+        <p class="lede">Manufacturing is our main focus. The same method works wherever a business runs on slips, registers and sheets. These are concept previews, not client projects.</p>
+      </div>
+      <div class="tabs" id="ind-tabs" role="tablist" aria-label="Other industries">
+        <button class="tab" role="tab" id="ti-logistics" type="button" aria-controls="pi-logistics">Logistics</button>
+        <button class="tab" role="tab" id="ti-hotels" type="button" aria-controls="pi-hotels">Hotels and restaurants</button>
+        <button class="tab" role="tab" id="ti-laundry" type="button" aria-controls="pi-laundry">Laundry</button>
+        <button class="tab" role="tab" id="ti-salons" type="button" aria-controls="pi-salons">Salons and parlours</button>
+      </div>
+
+      <div class="ind s1 on" role="tabpanel" id="pi-logistics" aria-labelledby="ti-logistics">
+        <div>
+          <h3>Logistics</h3>
+          <p>Drivers log trips, fuel and delivery proof from the road. The office sees every vehicle and every cost.</p>
+          <ul class="items">
+            <li><span class="paper">Challan</span><span class="sr"> replaced by </span><span class="mod2">Loads</span></li>
+            <li><span class="paper">Trip sheet</span><span class="sr"> replaced by </span><span class="mod2">Trips</span></li>
+            <li><span class="paper">Diesel slip</span><span class="sr"> replaced by </span><span class="mod2">Fuel</span></li>
+            <li><span class="paper">Delivery proof</span><span class="sr"> replaced by </span><span class="mod2">Proof of delivery</span></li>
+          </ul>
+        </div>
+        <div class="pv" data-pv="logistics" data-name="industry_logistics"></div>
+      </div>
+      <div class="ind s2" role="tabpanel" id="pi-hotels" aria-labelledby="ti-hotels">
+        <div>
+          <h3>Hotels and restaurants</h3>
+          <p>One flow from the table order to the kitchen to the bill, and a live view of which rooms are ready.</p>
+          <ul class="items">
+            <li><span class="paper">Room register</span><span class="sr"> replaced by </span><span class="mod2">Rooms</span></li>
+            <li><span class="paper">KOT slip</span><span class="sr"> replaced by </span><span class="mod2">Orders</span></li>
+            <li><span class="paper">Housekeeping list</span><span class="sr"> replaced by </span><span class="mod2">Room status</span></li>
+            <li><span class="paper">Bill book</span><span class="sr"> replaced by </span><span class="mod2">Billing</span></li>
+          </ul>
+        </div>
+        <div class="pv" data-pv="hotels" data-name="industry_hotels"></div>
+      </div>
+      <div class="ind s3" role="tabpanel" id="pi-laundry" aria-labelledby="ti-laundry">
+        <div>
+          <h3>Laundry</h3>
+          <p>Every garment tracked from pickup to delivery, with dues and reminders handled without a notebook.</p>
+          <ul class="items">
+            <li><span class="paper">Pickup slip</span><span class="sr"> replaced by </span><span class="mod2">Pickups</span></li>
+            <li><span class="paper">Garment tag</span><span class="sr"> replaced by </span><span class="mod2">Tracking</span></li>
+            <li><span class="paper">Delivery diary</span><span class="sr"> replaced by </span><span class="mod2">Deliveries</span></li>
+            <li><span class="paper">Udhaar khata</span><span class="sr"> replaced by </span><span class="mod2">Dues</span></li>
+          </ul>
+        </div>
+        <div class="pv" data-pv="laundry" data-name="industry_laundry"></div>
+      </div>
+      <div class="ind s4" role="tabpanel" id="pi-salons" aria-labelledby="ti-salons">
+        <div>
+          <h3>Salons and parlours</h3>
+          <p>Bookings in one calendar, commission added up by itself, and a warning when stock runs low.</p>
+          <ul class="items">
+            <li><span class="paper">Appointment diary</span><span class="sr"> replaced by </span><span class="mod2">Bookings</span></li>
+            <li><span class="paper">Service card</span><span class="sr"> replaced by </span><span class="mod2">Services</span></li>
+            <li><span class="paper">Product stock</span><span class="sr"> replaced by </span><span class="mod2">Stock</span></li>
+            <li><span class="paper">Staff commission</span><span class="sr"> replaced by </span><span class="mod2">Commission</span></li>
+          </ul>
+        </div>
+        <div class="pv" data-pv="salons" data-name="industry_salons"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec desk" id="process" aria-labelledby="h-process" data-nav>
+    <div class="wrap">
+      <div class="sec-h">
+        <h2 id="h-process">How we work</h2>
+        <p class="lede">Six steps from your registers and spreadsheets to working software.</p>
+      </div>
+      <ol class="steps" id="steps">
+        <li class="step s0"><div class="node" aria-hidden="true">1</div><h3>Understand</h3><p>We study your current workflow, registers, spreadsheets and operational problems.</p></li>
+        <li class="step s1"><div class="node" aria-hidden="true">2</div><h3>Analyze</h3><p>We find the inefficiencies and define what the software needs to do.</p></li>
+        <li class="step s2"><div class="node" aria-hidden="true">3</div><h3>Design</h3><p>We prepare the solution structure and show how the process can work digitally.</p></li>
+        <li class="step s4"><div class="node" aria-hidden="true">4</div><h3>Develop</h3><p>We build customized software to the requirements you have approved.</p></li>
+        <li class="step s0"><div class="node" aria-hidden="true">5</div><h3>Implement</h3><p>We deploy the solution and help your team understand and use it.</p></li>
+        <li class="step s1"><div class="node" aria-hidden="true">6</div><h3>Support</h3><p>We provide maintenance and improvements according to the agreed scope.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec desk why-sec" id="why" aria-labelledby="h-why" data-nav>
+    <div class="wrap">
+      <div class="sec-h">
+        <h2 id="h-why">Why SMEbloc</h2>
+        <p class="lede">Practical SME software solutions, without unnecessary complexity.</p>
+      </div>
+      <ul class="why">
+        <li class="s0"><i class="mk" aria-hidden="true"></i><h3>Built to your requirements</h3><p>Customized according to your business requirements.</p></li>
+        <li class="s1"><i class="mk" aria-hidden="true"></i><h3>Follows your workflow</h3><p>Designed around the way your business already works.</p></li>
+        <li class="s2"><i class="mk" aria-hidden="true"></i><h3>Simple to use</h3><p>Clear, easy-to-use interfaces for the people on the floor and in the office.</p></li>
+        <li class="s4"><i class="mk" aria-hidden="true"></i><h3>Better visibility</h3><p>See what is happening in your operations without asking around.</p></li>
+        <li class="s0"><i class="mk" aria-hidden="true"></i><h3>Less manual data handling</h3><p>Enter information once instead of copying it between registers.</p></li>
+        <li class="s1"><i class="mk" aria-hidden="true"></i><h3>Information in one place</h3><p>Centralized records instead of slips, registers and separate sheets.</p></li>
+        <li class="s2"><i class="mk" aria-hidden="true"></i><h3>Reports for decisions</h3><p>Management reporting that supports day-to-day decisions.</p></li>
+        <li class="s4"><i class="mk" aria-hidden="true"></i><h3>Grows with you</h3><p>Scalable solutions as your business requirements grow.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec ink" id="faq" aria-labelledby="h-faq" data-nav>
+    <div class="wrap">
+      <div class="sec-h">
+        <h2 id="h-faq">Frequently asked questions</h2>
+      </div>
+      <div class="faq">
+{{FAQ_ITEMS}}
+      </div>
+    </div>
+  </section>
+
+  <section class="sec surf" id="contact" aria-labelledby="h-contact" data-nav>
+    <div class="wrap contact-grid">
+      <div class="contact-copy">
+        <h2 id="h-contact">Show us the slip your team trusts most.</h2>
+        <p class="lede">Send us a photo of one slip, register, or spreadsheet. We'll help you understand how that process could work as software.</p>
+{{REACH}}
+      </div>
+      <form class="slipform" id="enquiry" method="post" action="{{FORM_ACTION}}" aria-labelledby="h-form">
+        <h3 id="h-form">Enquiry slip</h3>
+{{FORM_NOTICE}}
+        <div class="frow">
+          <div class="ff"><label for="f-name">Full name</label><input id="f-name" name="name" type="text" autocomplete="name" required aria-describedby="e-name"><p class="err" id="e-name" hidden></p></div>
+          <div class="ff"><label for="f-company">Company name</label><input id="f-company" name="company" type="text" autocomplete="organization" required aria-describedby="e-company"><p class="err" id="e-company" hidden></p></div>
+          <div class="ff"><label for="f-mobile">Mobile number</label><input id="f-mobile" name="mobile" type="tel" inputmode="tel" autocomplete="tel" required aria-describedby="e-mobile"><p class="err" id="e-mobile" hidden></p></div>
+          <div class="ff"><label for="f-email">Email address</label><input id="f-email" name="email" type="email" autocomplete="email" required aria-describedby="e-email"><p class="err" id="e-email" hidden></p></div>
+          <div class="ff"><label for="f-industry">Industry</label>
+            <select id="f-industry" name="industry" required aria-describedby="e-industry">
+              <option value="">Choose your industry</option>
+              <option>Manufacturing</option>
+              <option>Logistics</option>
+              <option>Hotels and restaurants</option>
+              <option>Laundry</option>
+              <option>Salons and parlours</option>
+              <option>Other</option>
+            </select><p class="err" id="e-industry" hidden></p></div>
+          <div class="ff"><label for="f-need">What software do you need?</label>
+            <select id="f-need" name="software_needed" required aria-describedby="e-need">
+              <option value="">Choose one</option>
+              <option>Custom manufacturing software</option>
+              <option>Production management</option>
+              <option>Quality and rejection tracking</option>
+              <option>Inventory and stock management</option>
+              <option>Business process automation</option>
+              <option>Custom ERP</option>
+              <option>Web or mobile application</option>
+              <option>Management dashboards and reporting</option>
+              <option>Not sure yet</option>
+            </select><p class="err" id="e-need" hidden></p></div>
+          <div class="ff full"><label for="f-problem">Brief description of your problem</label><textarea id="f-problem" name="problem" required aria-describedby="e-problem"></textarea><p class="err" id="e-problem" hidden></p></div>
+        </div>
+        <div class="hp" aria-hidden="true"><label>Leave this field empty<input type="text" name="_gotcha" tabindex="-1" autocomplete="off"></label></div>
+        <p class="fnote">The details you enter are sent to SMEbloc so we can reply to your enquiry.</p>
+        <div class="formbtns">
+{{FORM_BUTTONS}}
+        </div>
+        <div id="form-status" role="status" aria-live="polite" tabindex="-1"></div>
+      </form>
+    </div>
+  </section>
+
+  <div class="band" aria-hidden="true"><div class="word" id="word"></div></div>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div><span class="mark foot-mark"><img src="assets/logo.png" width="139" height="40" alt="SMEbloc logo"></span><p>Simple Operations. Enterprise Scale.</p><p>&copy; {{YEAR}} SMEbloc</p></div>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="#services">Services</a>
+      <a href="#demos">Demos</a>
+      <a href="#process">How we work</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script type="application/json" id="site-config">{{SITE_CONFIG}}</script>
+<script src="assets/js/core.js" defer></script>
+<script src="assets/js/hero.js" defer></script>
+<script src="assets/js/previews.js" defer></script>
+<script src="assets/js/demos.js" defer></script>
+<script src="assets/js/ui.js" defer></script>
+</body>
+</html>

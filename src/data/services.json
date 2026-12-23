@@ -1,0 +1,45 @@
+{
+  "groups": [
+    {
+      "id": "floor",
+      "title": "On the shop floor",
+      "color": "y",
+      "items": [
+        { "name": "Custom Manufacturing Software", "desc": "Manufacturing management software built around your own process, from shop-floor entries to approvals, designed with your team." },
+        { "name": "Production Management Systems", "desc": "Production management software that tracks jobs, shifts and output, so the status of every job is visible without a walk around the floor." },
+        { "name": "Quality Management and Rejection Tracking", "desc": "Rejection tracking software that records each defect where it happens and shows which causes keep repeating." },
+        { "name": "Inventory and Stock Management", "desc": "Inventory management software for raw material, work in progress and finished goods, with low-stock flags." }
+      ]
+    },
+    {
+      "id": "business",
+      "title": "Across the business",
+      "color": "b",
+      "items": [
+        { "name": "Business Process Automation", "desc": "Enter a figure once and let it reach dispatch notes, stock and reports instead of typing it again." },
+        { "name": "Custom ERP Solutions", "desc": "Custom ERP software that joins only the modules you need, and can grow when your requirements do." }
+      ]
+    },
+    {
+      "id": "team",
+      "title": "For your team and management",
+      "color": "g",
+      "items": [
+        { "name": "Web and Mobile Applications", "desc": "Apps for phones and tablets for entries on the shop floor, and web applications for the office." },
+        { "name": "Management Dashboards and Reporting", "desc": "Output, rejections and dispatches on one screen, built from the data your team already records." }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "Also available",
+      "color": "p",
+      "secondary": true,
+      "items": [
+        { "name": "Cloud-based business applications", "desc": "Business applications you open in a browser, in the office or away from it." },
+        { "name": "IT consulting", "desc": "A practical look at what to move off paper first, and what can stay as it is." },
+        { "name": "Workflow digitization", "desc": "Turning registers, slips and Excel sheets into structured digital workflows." },
+        { "name": "Custom software integrations", "desc": "Connecting new software with the tools you already use, where those tools allow it." }
+      ]
+    }
+  ]
+}
