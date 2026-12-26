@@ -4,7 +4,7 @@
   var SM = window.SM = window.SM || {};
   var doc = document;
 
-  SM.reduce = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  SM.reduce = false;
   try { SM.cfg = JSON.parse(doc.getElementById('site-config').textContent) || {}; } catch (e) { SM.cfg = {}; }
 
   /* ---------- math ---------- */
